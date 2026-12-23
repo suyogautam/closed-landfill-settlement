@@ -1,6 +1,6 @@
 # Settlement of closed US landfills from satellite radar
 
-Code, data and results for the paper *Closed landfills keep sinking: a national satellite radar survey of settlement at 109 closed municipal landfills in the United States* (Prajima Sapkota and Suyog Gautam).
+Code, data and results for the paper *Closed landfills keep sinking: satellite radar and a physical model of waste settlement at 109 sites in the United States* (Prajima Sapkota and Suyog Gautam).
 
 ## Main results
 
