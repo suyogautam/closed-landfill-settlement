@@ -1,0 +1,163 @@
+id,name,state,lat,lon,opened,closed,climate,closing,fill,outline_acres,depth,depth_from,clean,why,speed,noise
+966,Fresh Kills SLF,NY,40.572,-74.188,1948.0,2002.0,wet,2001-2020,3 thick,281.077,11.027,maps,True,,12.762,0.5
+964,NJMC 1-E Landfill,NJ,40.77,-74.117,1950.0,2008.0,wet,2001-2020,3 thick,301.04,25.374,maps,False,poor radar signal,13.265,0.873
+732,Greater New Orleans LF,LA,29.918,-90.265,1969.0,1999.0,wet,1991-2000,1 thin,467.286,5.175,maps,False,poor radar signal,27.358,1.135
+1249,GROWS Landfill,PA,40.159,-74.777,1970.0,2017.0,wet,2001-2020,3 thick,151.918,21.814,maps,False,poor radar signal,1.072,0.5
+1252,Tullytown LF,PA,40.13,-74.805,1988.0,2017.0,wet,2001-2020,3 thick,389.801,26.891,maps,False,poor radar signal,0.621,0.5
+2285,Nelson Gardens LF,TX,29.342,-98.668,1980.0,1993.0,dry,1991-2000,2 medium,90.768,12.893,EPA list,True,,13.871,2.531
+474,CID Recycling and Disposal Facility,IL,41.655,-87.578,1966.0,2007.0,wet,2001-2020,3 thick,149.103,22.873,maps,False,poor radar signal,1.215,0.691
+1064,City of Greensboro White Street Landfill,NC,36.107,-79.73,1965.0,2005.0,wet,2001-2020,1 thin,46.653,8.675,height only,False,poor radar signal,1.509,0.5
+10420,Bellfort Boulevard Landfill,TX,29.669,-95.372,1954.0,1970.0,wet,to 1990,2 medium,156.165,6.447,EPA list,False,"poor radar signal, record too short, no speed",,0.761
+1489,Sunset Farms Landfill,TX,30.335,-97.625,1982.0,2015.0,dry,2001-2020,3 thick,103.259,8.547,maps,False,"poor radar signal, too noisy",9.522,6.55
+394,Toytown SLF,FL,27.872,-82.658,1961.0,1983.0,wet,to 1990,2 medium,199.421,5.374,maps,False,poor radar signal,2.865,0.5
+1580,I-95 Landfill,VA,38.688,-77.237,1973.0,1995.0,wet,1991-2000,3 thick,57.001,17.744,maps,False,"poor radar signal, record too short, no speed",,0.579
+721,Crescent Acres LF,LA,29.973,-89.996,1964.0,1992.0,wet,1991-2000,1 thin,178.334,4.385,height only,True,,13.217,1.258
+1714,St. Johns LF,OR,45.608,-122.759,1940.0,1991.0,wet,1991-2000,3 thick,143.792,11.46,EPA list,True,,7.1,0.514
+1799,Tri-Cities Landfill,AZ,33.476,-111.83,1972.0,1993.0,dry,1991-2000,2 medium,176.406,11.457,maps,True,,9.329,0.5
+759,Oaks SLF,MD,39.189,-77.121,1982.0,1994.0,wet,1991-2000,2 medium,223.267,14.81,maps,False,poor radar signal,1.17,0.5
+430,Bee Ridge LF,FL,27.296,-82.394,1971.0,1998.0,wet,1991-2000,2 medium,167.303,10.482,maps,False,poor radar signal,4.602,0.5
+1251,Pottstown LF,PA,40.271,-75.67,1948.0,2005.0,wet,2001-2020,2 medium,118.302,12.177,EPA list,True,,6.042,0.5
+1469,J.C. Elliott LF,TX,27.708,-97.455,1972.0,2007.0,dry,2001-2020,2 medium,169.063,12.671,height only,True,,26.095,3.207
+337,Mission Hills,CA,34.107,-118.488,1960.0,1976.0,dry,to 1990,3 thick,77.114,27.838,maps,True,,7.891,2.55
+1228,Broken Arrow LF,OK,36.09,-95.726,1977.0,2003.0,wet,2001-2020,1 thin,163.361,8.962,maps,False,poor radar signal,3.336,1.016
+1928,Palmetto Landfill,SC,34.935,-82.076,1979.0,2016.0,wet,2001-2020,3 thick,218.915,21.959,maps,True,,10.086,0.5
+1895,Forest Lawn Landfill,MI,41.776,-86.654,1970.0,2017.0,wet,2001-2020,3 thick,180.606,20.135,maps,True,,6.158,0.662
+1336,Bordeaux Landfill,TN,36.171,-86.844,1973.0,1994.0,wet,1991-2000,2 medium,152.282,4.139,height only,False,"poor radar signal, record too short, no speed",,0.514
+1881,"City Sand & Landfill, Inc.",MI,42.116,-83.494,1959.0,1993.0,wet,1991-2000,3 thick,178.03,14.762,maps,True,,7.733,0.5
+2302,Grand Forks Landfill,ND,47.944,-97.148,1965.0,2009.0,wet,2001-2020,1 thin,161.936,5.983,height only,False,poor radar signal,11.506,0.919
+320,West Contra Costa SLF,CA,37.968,-122.376,1953.0,2006.0,dry,2001-2020,3 thick,193.639,19.782,maps,True,,9.109,0.791
+475,Lake LF,IL,42.106,-87.812,1970.0,1993.0,wet,1991-2000,3 thick,119.745,13.945,maps,True,,36.424,0.5
+329,Recology Yuba-Sutter Landfill,CA,39.167,-121.557,1967.0,1996.0,dry,1991-2000,1 thin,102.076,8.016,maps,True,,4.913,1.755
+962,Kingsland Landfill,NJ,40.784,-74.113,1960.0,1988.0,wet,to 1990,3 thick,125.059,19.652,maps,True,,25.652,0.5
+1468,FM 812 Landfill,TX,30.156,-97.675,1968.0,1999.0,dry,1991-2000,2 medium,147.304,9.666,maps,True,,13.116,4.277
+1760,"Community Refuse Disposal, Incorporated - Norfolk",NE,41.961,-97.373,1970.0,1995.0,wet,1991-2000,1 thin,33.56,5.67,maps,True,,6.912,1.553
+2050,Model Landfill,OH,39.896,-83.031,1967.0,1985.0,wet,to 1990,1 thin,81.983,2.577,height only,False,poor radar signal,1.756,0.804
+961,L & D LF,NJ,39.984,-74.772,1968.0,1986.0,wet,to 1990,3 thick,146.85,9.063,maps,True,,11.513,0.5
+12121,Haley Pike Landfill,KY,38.058,-84.297,1977.0,2011.0,wet,2001-2020,2 medium,127.351,11.732,maps,False,poor radar signal,4.173,0.911
+534,Gary Sanitary LF,IN,41.584,-87.409,1955.0,1997.0,wet,1991-2000,1 thin,58.625,18.971,maps,True,,14.945,0.613
+144,Edom Hill Disposal Site,CA,33.88,-116.437,1967.0,2004.0,dry,2001-2020,2 medium,105.415,27.882,maps,True,,26.238,0.505
+11220,City of Fresno Landfill,CA,36.707,-119.831,1937.0,1987.0,dry,to 1990,2 medium,103.653,9.424,maps,True,,15.672,2.086
+1216,Fowler LF,OH,41.316,-80.627,1959.0,1990.0,wet,to 1990,2 medium,30.974,4.171,height only,True,,15.117,0.751
+1778,City of Garland Castle Drive Landfill,TX,32.935,-96.583,1978.0,2003.0,wet,2001-2020,2 medium,132.054,12.696,maps,False,poor radar signal,10.617,0.5
+778,Fall River Landfill,MA,41.751,-71.107,1940.0,2014.0,wet,2001-2020,2 medium,141.106,24.661,maps,True,,4.681,0.5
+1457,Maxwell Creek LF,TX,32.999,-96.58,1982.0,2005.0,wet,2001-2020,2 medium,106.219,7.728,maps,True,,14.383,0.53
+1784,Cocopah Landfill,AZ,32.592,-114.671,,2000.0,dry,1991-2000,1 thin,100.725,9.036,maps,True,,9.582,1.003
+1801,Trinity Oaks Landfill,TX,32.681,-96.63,1977.0,2003.0,wet,2001-2020,2 medium,108.707,10.451,maps,True,,17.117,0.852
+1916,York County LF,SC,34.977,-81.2,1950.0,1998.0,wet,1991-2000,1 thin,72.614,5.492,maps,False,poor radar signal,9.275,1.064
+521,Beecher Landfill,IL,41.392,-87.639,1972.0,1996.0,wet,1991-2000,2 medium,46.82,11.177,maps,False,"poor radar signal, record too short, no speed",,1.27
+979,North Sea LF,NY,40.931,-72.395,1963.0,1995.0,wet,1991-2000,1 thin,24.762,10.207,maps,True,,3.307,0.504
+1878,Ann Arbor SLF Phase I & II,MI,42.228,-83.7,1959.0,1992.0,wet,1991-2000,2 medium,39.819,10.744,EPA list,True,,14.818,0.5
+804,Freeway Landfill,MN,44.798,-93.293,1969.0,1990.0,wet,to 1990,1 thin,105.529,8.755,maps,False,poor radar signal,6.072,1.298
+467,Live Oak LF,GA,33.671,-84.343,1986.0,2004.0,wet,2001-2020,3 thick,105.202,17.793,height only,True,,43.88,0.5
+50,Arvin SLF,CA,35.19,-118.914,1971.0,2003.0,dry,2001-2020,2 medium,127.515,11.864,maps,True,,18.239,4.491
+436,Jacksonville North SLF,FL,30.442,-81.556,1976.0,1992.0,wet,1991-2000,2 medium,52.678,15.941,maps,True,,3.559,0.5
+727,Terrebonne Parish LF,LA,29.518,-90.67,1981.0,1997.0,wet,1991-2000,1 thin,186.552,2.678,height only,False,poor radar signal,0.821,1.352
+411,Leon County Landfill,FL,30.422,-84.144,1977.0,2016.0,wet,2001-2020,2 medium,131.876,7.864,height only,False,poor radar signal,10.403,0.632
+973,Oceanside LF,NY,40.619,-73.636,1964.0,1988.0,wet,to 1990,3 thick,136.475,24.067,EPA list,True,,8.191,0.737
+1066,Wilder's Grove Landfill,NC,35.789,-78.567,1972.0,1997.0,wet,1991-2000,2 medium,108.311,10.028,EPA list,True,,12.073,0.806
+527,River Bend Prairie Landfill,IL,41.645,-87.598,1974.0,2014.0,wet,2001-2020,3 thick,60.453,18.646,maps,False,poor radar signal,2.734,0.5
+20181,Douglas County Landfill,NE,41.336,-96.11,1973.0,1989.0,wet,to 1990,2 medium,153.208,10.997,maps,True,,14.923,0.5
+768,Sandy Hill SLF,MD,39.016,-76.791,1978.0,2000.0,wet,1991-2000,3 thick,94.426,16.463,maps,False,poor radar signal,41.993,0.5
+957,Kinsley's LF,NJ,39.79,-75.1,1960.0,1987.0,wet,to 1990,3 thick,146.369,15.2,height only,True,,15.745,0.5
+1170,Glenwillow Landfill,OH,41.357,-81.464,1940.0,1997.0,wet,1991-2000,2 medium,119.26,12.613,height only,True,,13.303,0.5
+1847,Blackberry Valley Landfill,SC,34.913,-82.486,1972.0,1987.0,wet,to 1990,1 thin,19.646,14.715,maps,False,poor radar signal,10.262,1.033
+1191,Willowcreek Landfill,OH,41.017,-81.099,1961.0,1993.0,wet,1991-2000,3 thick,183.368,11.277,height only,False,poor radar signal,1.817,1.122
+1615,Thurston County Waste and Recovery Center,WA,47.067,-122.765,1970.0,2000.0,wet,1991-2000,1 thin,23.019,5.25,maps,True,,6.001,0.5
+1737,Denver Regional Landfill (South),CO,40.029,-105.03,1980.0,2020.0,dry,2001-2020,3 thick,134.831,21.764,maps,True,,9.582,1.248
+850,Oak Ridge Landfill,MO,38.559,-90.527,1973.0,2011.0,wet,2001-2020,3 thick,123.709,18.412,maps,True,,11.436,0.5
+1982,Carroll County - Carrollton SR 166 MSW Landfill,GA,33.553,-85.156,1976.0,1997.0,wet,1991-2000,1 thin,45.415,10.418,maps,True,,10.807,1.075
+1035,Edgemere SLF,NY,40.602,-73.78,1938.0,1990.0,wet,to 1990,2 medium,84.176,8.595,EPA list,False,poor radar signal,4.03,0.681
+388,Hillsborough Heights LF,FL,28.015,-82.298,1976.0,1984.0,wet,to 1990,2 medium,65.135,6.729,height only,False,"poor radar signal, record too short, no speed",,0.615
+2293,Modelfill Landfill,AR,34.712,-92.332,1980.0,2012.0,wet,2001-2020,2 medium,115.841,13.549,maps,True,,15.974,0.5
+1948,Fort Bend County Landfill,TX,29.54,-95.832,1978.0,1993.0,wet,1991-2000,1 thin,89.16,5.041,maps,True,,19.628,0.628
+41,Amador County SLF,CA,38.303,-120.911,,2004.0,dry,2001-2020,1 thin,41.987,-3.25,height only,True,,1.519,1.396
+845,Southeast SLF,MO,38.977,-94.544,1972.0,1999.0,wet,1991-2000,3 thick,78.997,15.116,height only,False,poor radar signal,11.984,0.5
+518,Tazewell RDF,IL,40.682,-89.516,1975.0,2007.0,wet,2001-2020,3 thick,112.083,19.497,maps,False,poor radar signal,22.325,0.5
+1736,Central Weld County SLF,CO,40.351,-104.803,1971.0,1995.0,dry,1991-2000,1 thin,59.09,9.868,maps,True,,3.55,0.694
+2049,Eastside Landfill,TX,32.763,-97.265,1970.0,1993.0,dry,1991-2000,1 thin,81.576,11.44,maps,False,poor radar signal,20.224,0.795
+12102,I-66 Landfill,VA,38.852,-77.381,1964.0,1983.0,wet,to 1990,2 medium,90.606,18.144,maps,True,,10.977,0.5
+1448,Williamson County LF,TN,35.885,-87.085,1974.0,1998.0,wet,1991-2000,1 thin,53.668,2.664,maps,False,"poor radar signal, record too short, no speed",,1.347
+995,Sullivan County LF,NY,41.64,-74.66,1972.0,2009.0,wet,2001-2020,1 thin,38.547,16.268,maps,False,poor radar signal,2.993,0.5
+1519,Westside RDF,TX,32.727,-97.535,1975.0,2007.0,dry,2001-2020,3 thick,102.673,20.398,maps,True,,54.103,0.942
+2415,Fort Worth Regional LF,TX,32.789,-97.239,1979.0,1995.0,dry,1991-2000,2 medium,116.096,15.879,maps,True,,17.858,1.21
+514,Modern Landfill,IL,38.488,-90.028,1950.0,1997.0,wet,1991-2000,3 thick,51.716,4.436,maps,False,"poor radar signal, record too short, no speed",,0.65
+826,Flying Cloud SLF,MN,44.826,-93.448,1970.0,1988.0,wet,to 1990,3 thick,47.379,20.648,maps,False,poor radar signal,2.789,0.5
+1178,ELDA RDF,OH,39.187,-84.513,1973.0,1998.0,wet,1991-2000,3 thick,80.221,12.979,height only,False,poor radar signal,5.881,0.691
+44,American Canyon SLF,CA,38.181,-122.276,1966.0,1995.0,dry,1991-2000,2 medium,101.582,8.808,maps,True,,11.45,0.959
+1925,Roanoke Regional Landfill,VA,37.247,-79.868,1976.0,1994.0,wet,1991-2000,2 medium,99.433,12.853,maps,True,,11.643,1.039
+136,Double Butte Disposal Site,CA,33.72,-117.108,1973.0,1994.0,dry,1991-2000,1 thin,100.076,7.83,maps,True,,3.454,0.706
+11981,Fort Benning LF,GA,32.385,-84.865,1965.0,1983.0,wet,to 1990,2 medium,26.692,0.708,height only,True,,9.754,0.5
+1052,Buncombe County Old Landfill,NC,35.661,-82.608,1972.0,1998.0,wet,1991-2000,2 medium,46.063,10.028,EPA list,False,poor radar signal,8.069,1.335
+753,Midshore I - Regional Solid Waste Facility,MD,38.747,-76.02,1965.0,2010.0,wet,2001-2020,1 thin,51.106,10.314,EPA list,True,,13.378,1.22
+468,BJ Landfill,GA,33.93,-84.238,1955.0,1999.0,wet,1991-2000,2 medium,71.306,13.01,maps,False,poor radar signal,3.583,0.5
+748,Gude LF,MD,39.107,-77.14,1965.0,1982.0,wet,to 1990,2 medium,108.544,13.141,maps,False,"poor radar signal, record too short, no speed",,0.5
+958,Industrial Land Reclaiming (ILR) LF,NJ,40.488,-74.359,1963.0,1985.0,wet,to 1990,2 medium,112.558,15.532,maps,True,,24.652,0.74
+1818,Rock Prairie Road Landfill,TX,30.582,-96.253,1982.0,2011.0,wet,2001-2020,2 medium,100.804,13.293,maps,True,,34.917,0.878
+167,Harney Lane SLF,CA,38.099,-121.136,1948.0,1992.0,dry,1991-2000,2 medium,93.829,7.956,maps,True,,7.853,0.505
+1706,Winnebago County Snell Road Landfill,WI,44.06,-88.565,1968.0,1989.0,wet,to 1990,3 thick,80.506,10.27,maps,False,"poor radar signal, record too short, no speed",,0.5
+2445,Rio Grande Valley,TX,26.227,-98.029,1994.0,2014.0,dry,2001-2020,3 thick,97.116,20.431,maps,False,poor radar signal,3.267,0.826
+114,Sunnyvale LF,CA,37.418,-122.008,1920.0,1993.0,dry,1991-2000,1 thin,104.2,10.553,height only,True,,9.88,1.142
+802,Greenwood Street LF,MA,42.219,-71.79,1973.0,1986.0,wet,to 1990,1 thin,36.121,13.818,maps,True,,16.817,0.5
+201,Lopez Canyon SLF,CA,34.29,-118.391,1975.0,1996.0,dry,1991-2000,3 thick,117.61,30.549,maps,True,,34.754,0.525
+343,Toyon Canyon Landfill,CA,34.144,-118.301,1957.0,1985.0,dry,to 1990,3 thick,73.319,27.165,maps,True,,21.793,0.691
+416,Martin County Palm City II SLF,FL,27.184,-80.378,1985.0,2005.0,wet,2001-2020,2 medium,82.349,12.057,maps,True,,5.442,1.038
+1132,Sampson County LF,NC,34.963,-78.449,1973.0,2001.0,wet,2001-2020,2 medium,35.683,12.113,height only,True,,13.016,0.92
+2044,Hutchins Landfill,TX,32.66,-96.693,1978.0,1992.0,dry,1991-2000,1 thin,85.591,8.292,maps,False,poor radar signal,3.225,0.949
+124,Colton Sanitary Landfill,CA,34.046,-117.339,1965.0,2014.0,dry,2001-2020,3 thick,94.269,31.134,maps,True,,28.39,0.5
+10,Irvington SLF,AL,30.491,-88.211,1974.0,1981.0,wet,to 1990,1 thin,64.144,2.432,maps,True,,6.091,0.959
+1740,County Line LF,CO,39.564,-104.934,1965.0,1987.0,dry,to 1990,2 medium,60.732,12.177,EPA list,True,,8.698,0.5
+553,Munster LF,IN,41.532,-87.507,1960.0,2004.0,wet,2001-2020,1 thin,82.426,11.61,maps,True,,15.529,0.712
+100,Chateau Fresno LF,CA,36.688,-119.946,1950.0,1996.0,dry,1991-2000,3 thick,70.059,14.971,maps,False,too noisy,20.857,6.082
+165,Hanford SLF,CA,36.309,-119.596,1973.0,1997.0,dry,1991-2000,2 medium,38.228,4.667,maps,False,too noisy,3.909,30.943
+2061,Los Angeles Landfill,NM,35.181,-106.602,1978.0,1983.0,dry,to 1990,1 thin,71.648,6.733,EPA list,True,,10.228,0.5
+1570,Ivy Material Utilization Center,VA,38.021,-78.653,1966.0,2001.0,wet,2001-2020,1 thin,39.622,16.298,maps,True,,12.983,0.977
+447,Baker Place Road Landfill (Ph 1 & 2),GA,33.489,-82.235,1982.0,2006.0,wet,2001-2020,1 thin,86.001,8.412,maps,True,,7.855,0.622
+2427,Bobmeyer Road MSW Landfill,OH,39.36,-84.526,1971.0,1987.0,wet,to 1990,1 thin,41.994,4.871,EPA list,False,"poor radar signal, record too short, no speed",,0.517
+2442,Sinton Landfill,TX,28.011,-97.558,1972.0,2002.0,dry,2001-2020,1 thin,69.717,8.042,maps,True,,3.377,2.087
+120,Coachella Valley Disposal Site,CA,33.725,-116.142,1972.0,1997.0,dry,1991-2000,2 medium,69.561,22.273,maps,True,,9.433,0.5
+283,Southeast Regional Solid Waste Disposal Site,CA,36.59,-119.562,1970.0,1990.0,dry,to 1990,1 thin,59.276,7.814,maps,True,,8.288,2.604
+129,Crazy Horse Landfill,CA,36.795,-121.615,1934.0,2009.0,dry,2001-2020,1 thin,80.963,14.326,maps,True,,18.043,1.221
+347,Penrose LF,CA,34.219,-118.382,1960.0,1988.0,dry,to 1990,3 thick,90.227,23.035,maps,True,,7.574,0.5
+1719,Boulder Landfill,CO,39.94,-105.2,1973.0,1992.0,dry,1991-2000,1 thin,76.091,8.258,maps,True,,7.438,0.924
+111,City of Redding/Benton LF,CA,40.569,-122.411,,1990.0,wet,to 1990,1 thin,100.604,4.183,maps,True,,2.246,0.5
+1788,Queen Creek MSW Landfill,AZ,33.22,-111.647,1972.0,2007.0,dry,2001-2020,3 thick,70.353,8.562,maps,True,,7.999,0.51
+125,Contra Costa SLF,CA,37.988,-121.845,1949.0,1992.0,dry,1991-2000,3 thick,54.599,17.813,maps,True,,12.663,1.159
+876,Moberly Municipal SLF,MO,39.477,-92.508,1976.0,2005.0,wet,2001-2020,1 thin,38.538,10.02,maps,False,"poor radar signal, record too short, noise could not be measured, no speed",,
+1915,Newton LF,NC,35.656,-81.165,1981.0,1989.0,wet,to 1990,1 thin,61.462,3.804,height only,False,poor radar signal,19.799,0.516
+157,French Camp Landfill,CA,37.916,-121.295,,1999.0,dry,1991-2000,1 thin,49.742,9.789,maps,True,,6.782,0.788
+239,Recology Pacheco Pass LF,CA,36.996,-121.479,1950.0,2007.0,dry,2001-2020,1 thin,35.555,24.354,EPA list,True,,21.619,3.35
+1567,Weber County LF,UT,41.218,-111.99,1966.0,1996.0,dry,1991-2000,3 thick,62.845,-1.279,height only,True,,8.804,0.618
+1769,Harrison Landfill,AZ,32.163,-110.79,1972.0,1997.0,dry,1991-2000,2 medium,60.984,12.069,maps,True,,9.707,0.655
+171,Highgrove SLF,CA,34.007,-117.287,1947.0,1998.0,dry,1991-2000,3 thick,55.617,29.448,maps,True,,21.241,0.771
+1462,Mill Creek LF,TX,32.825,-97.526,1973.0,2001.0,dry,2001-2020,3 thick,77.787,16.297,maps,True,,18.444,0.703
+423,Dyer Boulevard LF,FL,26.782,-80.13,1968.0,1990.0,wet,to 1990,3 thick,105.442,8.621,maps,False,poor radar signal,2.233,0.658
+342,Corona Disposal Site,CA,33.867,-117.54,1960.0,1986.0,dry,to 1990,3 thick,66.847,11.865,maps,True,,7.547,0.5
+1656,Kent Highlands LF,WA,47.393,-122.288,1968.0,1986.0,wet,to 1990,3 thick,39.37,26.366,maps,True,,3.599,0.558
+104,China Grade SLF,CA,35.425,-118.929,1983.0,1992.0,dry,1991-2000,3 thick,41.02,23.637,maps,True,,20.606,2.849
+1781,City of Chandler Landfill,AZ,33.251,-111.825,1981.0,2005.0,dry,2001-2020,2 medium,54.884,8.282,maps,True,,7.843,0.5
+210,Mead Valley Disposal Site,CA,33.796,-117.283,1974.0,1997.0,dry,1991-2000,2 medium,60.67,16.802,maps,True,,5.641,0.5
+465,Watts Road LF,GA,33.786,-84.486,1970.0,1987.0,wet,to 1990,3 thick,19.849,7.879,EPA list,False,"poor radar signal, record too short, no speed",,0.53
+971,Monroe Livingston SLF,NY,42.99,-77.794,1965.0,1989.0,wet,to 1990,3 thick,68.268,13.84,maps,False,poor radar signal,-2.729,0.82
+1841,Tonawanda Landfill,NY,42.997,-78.889,1935.0,1989.0,wet,to 1990,1 thin,57.611,5.984,maps,True,,2.407,0.5
+333,Davis Street LF,CA,37.714,-122.195,1942.0,1980.0,dry,to 1990,3 thick,86.926,7.163,EPA list,True,,30.961,0.5
+1791,Tangerine Road MSW Landfill,AZ,32.419,-111.183,1984.0,2013.0,dry,2001-2020,3 thick,70.432,10.74,maps,True,,15.018,0.515
+121,Coalinga Disposal Site,CA,36.11,-120.359,1956.0,2009.0,dry,2001-2020,1 thin,19.37,7.841,maps,True,,6.293,1.872
+160,Glenn County LF Site,CA,39.634,-122.285,,2019.0,dry,2001-2020,1 thin,28.51,9.458,maps,True,,19.889,3.057
+2143,Los Alamos County LF,NM,35.875,-106.31,1974.0,2011.0,dry,2001-2020,1 thin,26.704,6.946,maps,True,,8.955,0.5
+1846,Cranston Sanitary Landfill,RI,41.736,-71.462,1943.0,1985.0,wet,to 1990,1 thin,16.455,9.442,maps,True,,20.468,0.5
+253,Ramona Avenue Landfill,CA,33.085,-116.863,1962.0,2009.0,dry,2001-2020,1 thin,27.669,13.913,maps,True,,15.753,0.5
+126,Corral Hollow LF,CA,37.67,-121.457,1955.0,1995.0,dry,1991-2000,1 thin,33.325,14.433,maps,True,,9.759,0.62
+1989,City of Bozeman SLF,MT,45.717,-111.024,1967.0,2007.0,dry,2001-2020,2 medium,32.206,10.35,maps,False,"poor radar signal, record too short, no speed",,0.514
+20861,South Stage Landfill,OR,42.302,-122.956,1960.0,1998.0,dry,1991-2000,2 medium,45.446,-7.341,height only,True,,2.078,0.5
+346,Sheldon-Arleta LF,CA,34.226,-118.404,1962.0,1974.0,dry,to 1990,3 thick,38.702,19.173,maps,True,,6.062,0.5
+1723,"Templeton Gap Landfill, Inc.",CO,38.935,-104.717,1957.0,1988.0,dry,to 1990,2 medium,24.531,14.167,maps,True,,9.705,0.558
+946,Edison Township SLF,NJ,40.489,-74.383,1970.0,1990.0,wet,to 1990,3 thick,35.772,14.334,maps,True,,10.243,0.5
+149,Exeter Disposal Site,CA,36.23,-119.152,,2005.0,dry,2001-2020,1 thin,30.978,5.262,maps,False,too noisy,17.838,12.267
+1,Vincent Mullins Landfill,AZ,32.241,-110.839,1976.0,1987.0,dry,to 1990,2 medium,49.054,10.073,maps,True,,13.453,0.5
+1780,Palos Verdes Landfill,CA,33.792,-118.352,1952.0,1980.0,dry,to 1990,3 thick,80.687,29.63,maps,True,,28.872,0.5
+233,Orange Avenue Disposal Inc.,CA,36.687,-119.763,1941.0,2007.0,dry,2001-2020,2 medium,30.47,18.315,maps,True,,14.333,1.096
+315,City of Watsonville Landfill,CA,36.914,-121.824,1963.0,2020.0,dry,2001-2020,3 thick,9.587,18.057,maps,True,,10.637,2.859
+298,Tuolumne County Central SLF,CA,37.948,-120.406,,2005.0,dry,2001-2020,2 medium,9.446,17.763,maps,True,,3.331,1.03
+199,Lewis Road SLF,CA,36.881,-121.699,1947.0,2002.0,dry,2001-2020,2 medium,11.789,17.349,maps,True,,8.78,3.262
+213,Milliken SLF,CA,34.036,-117.558,1957.0,1999.0,dry,1991-2000,3 thick,16.719,10.614,maps,True,,14.622,1.833
+1620,Northside LF,WA,47.727,-117.49,1962.0,1991.0,dry,1991-2000,3 thick,139.561,17.907,EPA list,True,,2.752,0.5

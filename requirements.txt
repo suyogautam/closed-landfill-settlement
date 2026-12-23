@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+matplotlib
+shapely
+pyproj
+openpyxl
+requests
+tqdm
+joblib
+h5py
+fsspec
+aiohttp
+asf_search
+earthengine-api
+rasterio
+jupyter

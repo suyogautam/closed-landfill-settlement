@@ -1,0 +1,52 @@
+115 places 2752 sinking 0.092 (0.076 to 0.109) n=115 rising 0.048 (0.030 to 0.068) n=115 middle -0.027548145401922727 pooled 0.09265988372093023
+109 places 2608 sinking 0.094 (0.076 to 0.112) n=109 rising 0.049 (0.030 to 0.071) n=109 middle -0.05930618959677089 pooled 0.09394171779141104
+         called_sinking  called_rising
+climate                               
+dry               0.109          0.055
+wet               0.075          0.042
+sink-rise 0.045 (0.015 to 0.073) n=109
+sites with >=20% false: 16; >=30%: 3
+speed/noise quantiles [3.1, 4.1, 7.5, 14.2] <3: 4 <4: 10 <5 16
+30+ 30 false 0.08472222222222221 sn<3 0 <4 2 min 3.094309234855371
+       id                                          name state  speed  noise     sn  called_sinking  called_rising    age
+7     337                                 Mission Hills    CA   7.89   2.55   3.09            0.00           0.00  45.14
+13    329                 Recology Yuba-Sutter Landfill    CA   4.91   1.76   2.80            0.29           0.00  25.06
+15   1468                               FM 812 Landfill    TX  13.12   4.28   3.07            0.25           0.04  21.95
+42     41                             Amador County SLF    CA   1.52   1.40   1.09            0.29           0.00  17.21
+45   1519                                  Westside RDF    TX  54.10   0.94  57.45            0.33           0.00  14.08
+47     44                           American Canyon SLF    CA  11.45   0.96  11.94            0.42           0.00  26.12
+68   2442                               Sinton Landfill    TX   3.38   2.09   1.62            0.08           0.04  18.93
+70    283  Southeast Regional Solid Waste Disposal Site    CA   8.29   2.60   3.18            0.04           0.00  31.20
+85    104                               China Grade SLF    CA  20.61   2.85   7.23            0.33           0.00  29.10
+91    121                        Coalinga Disposal Site    CA   6.29   1.87   3.36            0.17           0.00  12.20
+104   315                  City of Watsonville Landfill    CA  10.64   2.86   3.72            0.12           0.00   3.45
+105   298                   Tuolumne County Central SLF    CA   3.33   1.03   3.23            0.00           0.00  16.21
+106   199                                Lewis Road SLF    CA   8.78   3.26   2.69            0.12           0.00  19.16
+work any 32 radar yrs 25 >=3 3
+history sites 116 rule consistent True
+802 [[2013, 2014, 0.13, 0.01, False], [2014, 2015, 0.21, 0.0, True], [2015, 2016, 0.1, 0.02, False], [2016, 2017, 0.22, 0.02, True]]
+213 []
+1791 [[2013, 2014, 0.12, 0.05, False]]
+124 [[2022, 2023, 0.47, 0.04, True], [2023, 2024, 0.66, 0.04, True]]
+53 [[2015, 2016, 0.1, 0.02, False], [2016, 2017, 0.09, 0.02, False], [2017, 2018, 0.08, 0.02, False], [2025, 2026, 0.3, 0.02, True]]
+       id                         name   work  spots  inside  same_edge
+0     721            Crescent Acres LF  False  624.0    0.04       0.02
+1    1714                 St. Johns LF  False  594.0    0.21       0.08
+2     337                Mission Hills  False  302.0    0.21       0.08
+3   12102                I-66 Landfill  False  180.0    0.08      -0.03
+4      44          American Canyon SLF  False  460.0    0.18       0.27
+5     802          Greenwood Street LF   True    NaN     NaN        NaN
+6     201             Lopez Canyon SLF  False  534.0    0.75       0.64
+7     343        Toyon Canyon Landfill  False  327.0    0.76       0.31
+8      10                Irvington SLF   True  244.0    0.14       0.09
+9    1740               County Line LF  False  256.0    0.54       0.56
+10    347                   Penrose LF  False  312.0    0.37       0.37
+11   1719             Boulder Landfill  False  338.0    0.10       0.05
+12   1769            Harrison Landfill  False  277.0    0.09      -0.15
+13   1791  Tangerine Road MSW Landfill  False  315.0    0.02      -0.07
+14    346            Sheldon-Arleta LF   True  174.0    0.38       0.45
+15      1     Vincent Mullins Landfill   True  187.0    0.49       0.47
+16   1780        Palos Verdes Landfill  False  362.0    0.70       0.63
+17    213                 Milliken SLF  False   78.0    0.60       0.47
+inside 0.206 (0.100 to 0.544) n=17 edge 0.265 (0.047 to 0.466) n=17 14
+recomputed max diff 0.0

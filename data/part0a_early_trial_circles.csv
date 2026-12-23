@@ -1,0 +1,9 @@
+id,name,state,trial_rate,trial_noise,outcome
+1784,Cocopah Landfill,AZ,1.62,1.48,in the sample
+1799,Tri-Cities Landfill,AZ,4.29,0.50,in the sample
+337,Mission Hills,CA,-1.59,2.90,in the sample
+329,Recology Yuba-Sutter Landfill,CA,1.58,1.26,in the sample
+335,Industry Hills Sheraton Resort,CA,5.62,0.58,dropped in the photo check
+234,Oro Grande LF,CA,1.31,0.50,dropped in the photo check
+248,Ponderosa SLF,CA,0.48,0.82,dropped in the photo check
+268,San Marcos LF,CA,-0.23,0.66,dropped in the photo check

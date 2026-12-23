@@ -1,0 +1,117 @@
+photo_page,row_on_page,id,name,state,closed,reading,landsat_rule_saw_work,note
+1,1,966,Fresh Kills SLF,NY,2002.0,no clear work,no,
+1,2,636,Brooks Landfill,KS,2001.0,still receives waste,,active construction waste landfill (City of Wichita; Sedgwick County)
+1,3,2285,Nelson Gardens LF,TX,1993.0,no clear work,yes,
+1,4,721,Crescent Acres LF,LA,1992.0,no clear work,yes,
+1,5,1714,St. Johns LF,OR,1991.0,no clear work,no,
+1,6,1799,Tri-Cities Landfill,AZ,1993.0,no clear work,no,
+1,7,1251,Pottstown LF,PA,2005.0,no clear work,no,
+1,8,1469,J.C. Elliott LF,TX,2007.0,no clear work,yes,
+1,9,337,Mission Hills,CA,1976.0,no clear work,no,
+1,10,1928,Palmetto Landfill,SC,2016.0,"work seen or recorded, 2015 or later",no,bare to about 2015
+2,1,1895,Forest Lawn Landfill,MI,2017.0,"work seen or recorded, 2015 or later",yes,closing work to 2016
+2,2,1881,"City Sand & Landfill, Inc.",MI,1993.0,no clear work,no,
+2,3,320,West Contra Costa SLF,CA,2006.0,"work seen or recorded, 2015 or later",no,composting on top in every photo
+2,4,475,Lake LF,IL,1993.0,"work seen or recorded, 2015 or later",no,soil and building work on the west side 2019 to 2023
+2,5,329,Recology Yuba-Sutter Landfill,CA,1996.0,"work seen or recorded, 2015 or later",no,composting to about 2018
+2,6,962,Kingsland Landfill,NJ,1988.0,no clear work,no,
+2,7,1468,FM 812 Landfill,TX,1999.0,no clear work,no,
+2,8,1760,"Community Refuse Disposal, Incorporated - Norfolk",NE,1995.0,no clear work,no,
+2,9,961,L & D LF,NJ,1986.0,"work seen or recorded, 2015 or later",no,solar panels between 2017 and 2019
+2,10,534,Gary Sanitary LF,IN,1997.0,no clear work,no,
+3,1,144,Edom Hill Disposal Site,CA,2004.0,no clear work,no,
+3,2,11220,City of Fresno Landfill,CA,1987.0,no clear work,no,
+3,3,1216,Fowler LF,OH,1990.0,no clear work,no,
+3,4,1167,Cuyahoga Regional Sanitary LF,OH,1996.0,still receives waste,,construction waste landfill still run at the same address (WM; Ohio EPA letter 2024)
+3,5,778,Fall River Landfill,MA,2014.0,"work seen or recorded, 2015 or later",yes,capping to about 2016
+3,6,1457,Maxwell Creek LF,TX,2005.0,no clear work,no,
+3,7,1784,Cocopah Landfill,AZ,2000.0,"work seen or recorded, 2015 or later",yes,new cover between 2019 and 2021
+3,8,1801,Trinity Oaks Landfill,TX,2003.0,no clear work,no,
+3,9,53,"Azusa Land Reclamation Company, Inc.",CA,1991.0,still receives waste,,inert waste still accepted (CalRecycle)
+3,10,979,North Sea LF,NY,1995.0,no clear work,no,
+4,1,1878,Ann Arbor SLF Phase I & II,MI,1992.0,no clear work,no,
+4,2,467,Live Oak LF,GA,2004.0,no clear work,no,
+4,3,50,Arvin SLF,CA,2003.0,no clear work,no,
+4,4,436,Jacksonville North SLF,FL,1992.0,no clear work,no,
+4,5,973,Oceanside LF,NY,1988.0,no clear work,yes,
+4,6,1066,Wilder's Grove Landfill,NC,1997.0,"work seen or recorded, 2015 or later",yes,large bare area 2020
+4,7,20181,Douglas County Landfill,NE,1989.0,no clear work,no,
+4,8,957,Kinsley's LF,NJ,1987.0,"work seen or recorded, 2015 or later",no,"solar by 2015, soil work to 2023"
+4,9,1170,Glenwillow Landfill,OH,1997.0,no clear work,no,
+4,10,1615,Thurston County Waste and Recovery Center,WA,2000.0,no clear work,no,
+5,1,1737,Denver Regional Landfill (South),CO,2020.0,"work seen or recorded, 2015 or later",yes,"top reworked, new surface 2021"
+5,2,850,Oak Ridge Landfill,MO,2011.0,no clear work,yes,
+5,3,1982,Carroll County - Carrollton SR 166 MSW Landfill,GA,1997.0,no clear work,no,
+5,4,2293,Modelfill Landfill,AR,2012.0,no clear work,no,
+5,5,1948,Fort Bend County Landfill,TX,1993.0,no clear work,no,
+5,6,41,Amador County SLF,CA,2004.0,no clear work,yes,
+5,7,1736,Central Weld County SLF,CO,1995.0,no clear work,no,
+5,8,12102,I-66 Landfill,VA,1983.0,"work seen or recorded, 2015 or later",no,activity on top in every photo
+5,9,1519,Westside RDF,TX,2007.0,no clear work,no,
+5,10,2415,Fort Worth Regional LF,TX,1995.0,no clear work,no,
+6,1,44,American Canyon SLF,CA,1995.0,no clear work,yes,
+6,2,1925,Roanoke Regional Landfill,VA,1994.0,no clear work,no,
+6,3,136,Double Butte Disposal Site,CA,1994.0,no clear work,no,
+6,4,11981,Fort Benning LF,GA,1983.0,"work seen or recorded, 2015 or later",no,bare in 2015
+6,5,753,Midshore I - Regional Solid Waste Facility,MD,2010.0,"work seen or recorded, 2015 or later",no,new cap 2015 to 2017
+6,6,958,Industrial Land Reclaiming (ILR) LF,NJ,1985.0,"work seen or recorded, 2015 or later",no,solar panels 2015 to 2017
+6,7,1818,Rock Prairie Road Landfill,TX,2011.0,no clear work,no,
+6,8,167,Harney Lane SLF,CA,1992.0,no clear work,no,
+6,9,114,Sunnyvale LF,CA,1993.0,no clear work,no,
+6,10,802,Greenwood Street LF,MA,1986.0,"work seen or recorded, 2015 or later",yes,"bare 2014, solar panels by 2018"
+7,1,201,Lopez Canyon SLF,CA,1996.0,no clear work,no,
+7,2,343,Toyon Canyon Landfill,CA,1985.0,no clear work,no,
+7,3,416,Martin County Palm City II SLF,FL,2005.0,no clear work,no,
+7,4,1132,Sampson County LF,NC,2001.0,no clear work,no,
+7,5,124,Colton Sanitary Landfill,CA,2014.0,"work seen or recorded, 2015 or later",yes,no work in the photos (last one 2022); new cover 2022 to 2024 in public records
+7,6,10,Irvington SLF,AL,1981.0,no clear work,yes,
+7,7,653,Harvey County LF,KS,2002.0,still receives waste,,construction waste cells built over the closed landfill (KDHE permit)
+7,8,1740,County Line LF,CO,1987.0,"work seen or recorded, 2015 or later",no,small bare patches 2019
+7,9,553,Munster LF,IN,2004.0,no clear work,no,
+7,10,2061,Los Angeles Landfill,NM,1983.0,no clear work,no,
+8,1,1570,Ivy Material Utilization Center,VA,2001.0,no clear work,yes,
+8,2,447,Baker Place Road Landfill (Ph 1 & 2),GA,2006.0,no clear work,no,
+8,3,2442,Sinton Landfill,TX,2002.0,no clear work,no,
+8,4,120,Coachella Valley Disposal Site,CA,1997.0,no clear work,no,
+8,5,283,Southeast Regional Solid Waste Disposal Site,CA,1990.0,no clear work,no,
+8,6,129,Crazy Horse Landfill,CA,2009.0,no clear work,no,
+8,7,347,Penrose LF,CA,1988.0,"work seen or recorded, 2015 or later",no,storage lots spread 2016 to 2020
+8,8,1719,Boulder Landfill,CO,1992.0,no clear work,no,
+8,9,111,City of Redding/Benton LF,CA,1990.0,no clear work,yes,
+8,10,1788,Queen Creek MSW Landfill,AZ,2007.0,no clear work,yes,
+9,1,125,Contra Costa SLF,CA,1992.0,no clear work,yes,
+9,2,1406,McMinn County LF,TN,2016.0,still receives waste,,open to the public (McMinn County)
+9,3,157,French Camp Landfill,CA,1999.0,no clear work,yes,
+9,4,239,Recology Pacheco Pass LF,CA,2007.0,no clear work,no,
+9,5,1567,Weber County LF,UT,1996.0,"work seen or recorded, 2015 or later",no,regraded about 2016 to 2018
+9,6,1769,Harrison Landfill,AZ,1997.0,no clear work,no,
+9,7,171,Highgrove SLF,CA,1998.0,no clear work,no,
+9,8,1462,Mill Creek LF,TX,2001.0,no clear work,no,
+9,9,342,Corona Disposal Site,CA,1986.0,no clear work,no,
+9,10,1239,Klamath Falls LF,OR,2001.0,still receives waste,,listed as open every day (Klamath County)
+10,1,1656,Kent Highlands LF,WA,1986.0,no clear work,no,
+10,2,104,China Grade SLF,CA,1992.0,no clear work,no,
+10,3,1781,City of Chandler Landfill,AZ,2005.0,no clear work,no,
+10,4,210,Mead Valley Disposal Site,CA,1997.0,no clear work,yes,
+10,5,1841,Tonawanda Landfill,NY,1989.0,"work seen or recorded, 2015 or later",yes,solar panels 2019 to 2021
+10,6,333,Davis Street LF,CA,1980.0,"work seen or recorded, 2015 or later",no,large soil work 2018 to 2022
+10,7,1791,Tangerine Road MSW Landfill,AZ,2013.0,"work seen or recorded, 2015 or later",no,"bare and reworked, most in 2021"
+10,8,121,Coalinga Disposal Site,CA,2009.0,"work seen or recorded, 2015 or later",no,closing work to about 2016
+10,9,160,Glenn County LF Site,CA,2019.0,"work seen or recorded, 2015 or later",no,new cover 2020
+10,10,2143,Los Alamos County LF,NM,2011.0,"work seen or recorded, 2015 or later",no,"solar by 2014, more by 2018"
+11,1,1846,Cranston Sanitary Landfill,RI,1985.0,"work seen or recorded, 2015 or later",no,"cap or grass 2016, solar by 2021"
+11,2,253,Ramona Avenue Landfill,CA,2009.0,no clear work,no,
+11,3,126,Corral Hollow LF,CA,1995.0,no clear work,yes,
+11,4,20861,South Stage Landfill,OR,1998.0,no clear work,no,
+11,5,346,Sheldon-Arleta LF,CA,1974.0,no clear work,yes,
+11,6,1723,"Templeton Gap Landfill, Inc.",CO,1988.0,no clear work,no,
+11,7,946,Edison Township SLF,NJ,1990.0,no clear work,no,
+11,8,1,Vincent Mullins Landfill,AZ,1987.0,"work seen or recorded, 2015 or later",no,yard at the east end
+11,9,1537,Payson City LF,UT,2014.0,still receives waste,,city landfill open to the public (Payson City)
+11,10,1780,Palos Verdes Landfill,CA,1980.0,no clear work,no,
+12,1,233,Orange Avenue Disposal Inc.,CA,2007.0,no clear work,no,
+12,2,315,City of Watsonville Landfill,CA,2020.0,"work seen or recorded, 2015 or later",no,small bare patch 2020
+12,3,298,Tuolumne County Central SLF,CA,2005.0,no clear work,yes,
+12,4,199,Lewis Road SLF,CA,2002.0,no clear work,no,
+12,5,213,Milliken SLF,CA,1999.0,no clear work,no,
+12,6,1620,Northside LF,WA,1991.0,no clear work,no,

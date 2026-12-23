@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+landfill_cache/
+landfill_study/
+.netrc
+.env
+model/B.pkl

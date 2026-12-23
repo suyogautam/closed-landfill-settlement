@@ -1,0 +1,72 @@
+studied 162 good 109 dry 61 wet 48 states 28 sinking 107 rising 0 unusable 53
+median 10.807026783075717 IQR [7.6, 15.7] 10-90 [3.6, 24.9] max 54.103483508057074 noise median 0.6222521847116984 years 10.038329911019673 age range 3.4503764544833757 47.14065708418889 25.058521560574945
+not clearly sinking [[41, 'Amador County SLF', 'CA', 1.5192048585495759, 1.395886207117247], [2442, 'Sinton Landfill', 'TX', 3.3773550803476216, 2.086934251245626]]
+closed>=30yr 30 30 10.235539400735387 [ 8.23935776 15.1172607 ]
+median CI [ 9.58173927 13.0160948 ]
+depth range 2.432158004271065 31.134378693434044 12.17676 acres 10.0 97.0 1416.0 outline acres sum 9161.768880005495
+
+===== NEW =====
+1. Depth against speed: rank correlation +0.28 (95% range +0.06 to +0.48, 97 sites)
+     after removing size, age and climate: +0.27 (+0.07 to +0.47)
+2. Speed = depth^b / age^p, age = average waste age (92 sites)
+     b = 0.55 (0.19 to 0.82); 1 means twice the depth sinks twice as fast
+     p = 0.09 (-0.59 to 0.87); 1 is the classic rule, 0 means no fading
+2. Speed = depth^b / age^p, age = years since closure (97 sites)
+     b = 0.56 (0.21 to 0.79); 1 means twice the depth sinks twice as fast
+     p = -0.01 (-0.24 to 0.26); 1 is the classic rule, 0 means no fading
+3. Sinking per year as a share of depth: middle value 0.091% (95% range 0.078% to 0.106%, 85 sites where the older map shows less waste)
+     within a factor of two of the 0.1% rule: 69% of these sites
+4. Wet sites sink 1.10 times as fast as dry sites of the same depth and age (95% range 0.81 to 1.39)
+
+===== NEW AND PILOT =====
+1. Depth against speed: rank correlation +0.40 (95% range +0.21 to +0.57, 116 sites)
+     after removing size, age and climate: +0.39 (+0.21 to +0.57)
+2. Speed = depth^b / age^p, age = average waste age (111 sites)
+     b = 0.73 (0.45 to 0.94); 1 means twice the depth sinks twice as fast
+     p = 0.02 (-0.59 to 0.71); 1 is the classic rule, 0 means no fading
+2. Speed = depth^b / age^p, age = years since closure (116 sites)
+     b = 0.74 (0.52 to 0.97); 1 means twice the depth sinks twice as fast
+     p = 0.05 (-0.22 to 0.30); 1 is the classic rule, 0 means no fading
+3. Sinking per year as a share of depth: middle value 0.093% (95% range 0.081% to 0.105%, 100 sites where the older map shows less waste)
+     within a factor of two of the 0.1% rule: 72% of these sites
+4. Wet sites sink 1.11 times as fast as dry sites of the same depth and age (95% range 0.87 to 1.40)
+check dry 56 0.4 0.1 0.64
+check wet 41 0.07 -0.29 0.4
+check sure outlines 88 0.26 0.02 0.47
+check maps depth 85 0.34 0.11 0.54
+check strong 76 0.38 0.14 0.6
+check unsure too 106 0.26 0.05 0.44
+check no work 71 0.37 0.11 0.59
+check open sites kept 102 0.29 0.09 0.5
+states -0.03517815706682215 0.40531487709986497
+tons_per_acre 0.26 0.03 0.43
+tons_traced 0.25 0.06 0.44
+inside 85 pos 85 (0.65, [0.585, 0.732]) core (0.545, [0.418, 0.602]) 77 edge (0.346, [0.289, 0.441]) 66 82 b (0.75, [0.67, 0.822]) 85 strong 0.7058823529411765
+dry (0.69, [0.595, 0.787]) 50
+wet (0.64, [0.477, 0.7]) 35
+halves 109 (-1.071, [-1.63, -0.464]) slower 0.7064220183486238 ground (-0.005, [-0.188, 0.216]) clearly slower 26 faster 4 pct (-10.642, [-16.948, -6.908]) 105 apart 5.019164955509723
+p from_waste (0.956, [0.584, 1.308]) 100
+p from_close (0.353, [0.181, 0.564]) 105
+other side 58 tried 64 0.87 0.7513386860536359 0.9431418887542569
+ratio (0.97, [0.931, 1.024]) both sinking 53
+down 12.255160233347517 side 0.714829559291127 pearson 0.8863624980603902
+lidar 19 19 0.14 -0.43 0.7 lower 13 med 13.8 14.9
+lidar 18 without Azusa 18 0.34 -0.24 0.78 lower 13 med 14.0 14.6
+lidar no documented work 14 0.51 -0.16 0.88 lower 11 med 14.0 12.0
+lidar no work seen or documented 12 0.55 -0.22 0.92 lower 9 med 14.0 13.8
+C 92 (0.104, [0.092, 0.114]) IQR [0.071, 0.153] 10-90 [0.041, 0.189] in .02-.34 0.9565217391304348 0.9130434782608695 0.967391304347826
+WORK 29 no work 80 78 11.12 [ 9.24388178 13.21677897] work median 10.64
+inside no work 63 (0.677, [0.595, 0.732]) 63 (0.309, [0.189, 0.435]) (0.75, [0.668, 0.829])
+halves no work 80 (-1.044, [-1.63, -0.464])
+pct no work (-13.226, [-17.007, -7.612])
+p no work (1.05, [0.605, 1.454]) 74
+laser inside all 17 17 (0.206, [0.1, 0.544]) edge (0.265, [0.047, 0.466]) 14
+laser inside no work 12 12 (0.206, [0.122, 0.65]) edge (0.177, [0.064, 0.457]) 11
+false 109 2608 (0.094, [0.076, 0.111]) (0.049, [0.031, 0.072]) ground (-0.059, [-0.116, 0.006])
+second map 55 of 101 0.77 0.58626133992013 0.8893239722156671 ratio (0.597, [0.517, 0.684]) med 12.302006222623241 8.005723939277232 sinking 53 clear 36
+C maps only 80 (0.1, [0.088, 0.115])
+waste age median 39.3 thick spread 16-84 1.619473225830399 C spread 1.9768858778848908
+no work by the Landsat rule 84 sinking 83 median 11.6 thickness link 0.32 0.08 0.54 75
+no work by either method 63 sinking 62 median 12.8 thickness link 0.44 0.18 0.66 57
+rate / noise: median 14.2 closed 30+ years: above 3 times 30 above 4 times 28 of 30
+with the 4 dropped trial sites 109 of 113 clearly sinking

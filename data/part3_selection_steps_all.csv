@@ -1,0 +1,16 @@
+rule,sites
+Landfills in the lower 48 states,2265
+"Closed, with a known year 1960-2020",960
+Area and waste amount known,628
+"At least 5,000 tons per acre",587
+At least 10 acres,555
+No open landfill within 1 km,545
+Only the larger of two sites within 1 km,535
+"Not a pilot site, or within 1 km of one",514
+Climate known,514
+Dropped after the photo check,30
+Picked: the largest in each of the 18 groups,173
+"Dropped in the second photo check, not replaced",4
+New sites measured,169
+Good radar data,116
+Sure depth too: used in the tests,103
